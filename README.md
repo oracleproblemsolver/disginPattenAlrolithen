@@ -93,3 +93,5 @@ python test_위험.py      # 위험 변수 47개
 결과는 모두 `판정.db`에 key → value로 저장됩니다. Python 3.10 이상과 NumPy 1.26 이상이 필요하고, 테스트의 raise 계수는 Python 3.12 이상에서만 측정됩니다.
 
 try/except를 상속으로만 재사용 → 예외와 처리기가 구조화된 데이터가 됨 → DB에 저장(Model) → 판정은 Controller, 보고는 View → MVC 모양
+
+try/except를 상속으로 한 곳에 모으고 예외와 처리기를 DB에 key → value로 남기기 때문에, 보안 규칙은 except 한 곳에만 넣으면 되고 점검은 DB 쿼리 한 번으로 끝난다.
